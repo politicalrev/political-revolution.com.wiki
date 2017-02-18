@@ -7,7 +7,7 @@ If you have been invited to be a member of the [github team](https://github.com/
 1. Commit your changes to your local repo on a new branch.
 1. Push your new branch.
 1. Create a pull request:
-    * The base will be 'master' and the compare will be the name of your new branch.
+    * The base will be *master* and the compare will be the name of your new branch.
     * Add a title and description that describes the changes in your pull request.
     * Click 'Create pull request'.
 
@@ -15,16 +15,18 @@ Travis CI will automatically build your pull request and Github will post to our
 
 If there are comments and you need to make additional changes, commit more changes to your branch locally and push them to github. Your new commits will automatically be reflected in your pull request. When the pull request is ready, it will be merged and you should be able to see your changes in the staging environment: https://staging.political-revolution.com/
 
+Thanks for contributing! If you need help or have any questions, ask on one of the dev Slack channels!
+
 ## Forking the repository and creating a pull request
 
-If you don't have push privileges, you can still contribute pull requests by forking the repository. Forking the repository creates a new copy of the repository under your own account. From a git perspective, the new repo will be unconnected to the politicalrev repo. But in github, you can create a pull request across forks.
+If you don't have push privileges, you can still contribute pull requests by forking the repository. Forking creates a new copy of the repository under your own account. From a git perspective, the new repo will be unconnected to the politicalrev repo. But in github, you can create a pull request across forks.
 
 1. Fork the repo by clicking the 'Fork' button in the top right.
 1. Clone your fork to your local machine where you will make your changes, test, and commit to a new branch.
 1. Push your branch (to your forked repo in github).
 1. Create a pull request
-    * The base fork will be politicalrev/political-revolution.com and base will be 'master'.
-    * The head fork will be <your account>/political-revolution.com and compare will be the name of your new branch.
+    * On the left, the base fork should be **politicalrev/political-revolution.com** and base should be **master**.
+    * The head fork will be **\<your account\>/political-revolution.com** and compare will be the name of your new branch.
     * Add a title and description that describes the changes in your pull request.
     * Click 'Create pull request'.
 
