@@ -22,7 +22,12 @@ Thanks for contributing! If you need help or have any questions, ask on one of t
 If you don't have push privileges, you can still contribute pull requests by forking the repository. Forking creates a new copy of the repository under your own account. From a git perspective, the new repo will be unconnected to the politicalrev repo. But in github, you can create a pull request across forks.
 
 1. Fork the repo by clicking the 'Fork' button in the top right.
-1. Clone your fork to your local machine where you will make your changes, test, and commit to a new branch.
+1. Clone your fork to your local machine.
+    * If you already cloned this repo, you will need to update the origin:  
+    **'git remote set-url origin git://your.forked.repo'**
+    * You should also set the upstream repository:  
+    **'git remote add upstream https://github.com/politicalrev/political-revolution.com'**
+1. Make your changes, test, and commit to a new branch.
 1. Push your branch (to your forked repo in github).
 1. Create a pull request
     * On the left, the base fork should be **politicalrev/political-revolution.com** and base should be **master**.
