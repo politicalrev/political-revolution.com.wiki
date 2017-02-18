@@ -11,7 +11,7 @@ If you have been invited to be a member of the [github team](https://github.com/
     * Add a title and description that describes the changes in your pull request.
     * Click 'Create pull request'.
 
-Travis CI will automatically build your pull request and Github will post to our slack channel letting everyone know a pull request has been submitted. Someone will review your changes (probably @smona or @innovativedmm).
+Travis CI will automatically build your pull request and Github will post to our slack channel letting everyone know a pull request has been submitted. A team lead will review your changes (probably @smona or @innovativedmm).
 
 If there are comments and you need to make additional changes, commit more changes to your branch locally and push them to github. Your new commits will automatically be reflected in your pull request. When the pull request is ready, it will be merged and you should be able to see your changes in the staging environment: https://staging.political-revolution.com/
 
@@ -30,6 +30,6 @@ If you don't have push privileges, you can still contribute pull requests by for
     * Add a title and description that describes the changes in your pull request.
     * Click 'Create pull request'.
 
-Again, @smona or @innovativedmm will review your changes, merge them, and you'll be able to see the changes in the staging environment: https://staging.political-revolution.com/
+Again, @smona or @innovativedmm will review your changes, merge them, and after Travis CI automatically deploys your changes, you'll be able to see it in action in the staging environment: https://staging.political-revolution.com/
 
 Thanks for contributing! If you need help or have any questions, ask on one of the dev Slack channels!
