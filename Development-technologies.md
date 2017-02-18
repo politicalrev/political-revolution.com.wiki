@@ -19,5 +19,5 @@ This page introduces some of the technologies used in this project.
 
 ## Deployment
 
-* [Docker](https://www.docker.com/) - Docker is a container platform. It allows us to deploy the same container locally or to production. When the code runs inside the Docker container, it will see the exact same environment. [In our case](https://github.com/politicalrev/political-revolution.com/blob/master/docker-compose.yml), Linux, PHP7, MySQL, etc.
+* [Docker](https://www.docker.com/) - Docker is a container platform. It allows us to deploy the same container locally or to production. When the code runs inside the Docker container, it will see the exact same environment. [In our case](https://github.com/politicalrev/political-revolution.com/blob/master/docker-compose.yml): Linux, PHP7, MySQL, etc.
 * [Travis CI](https://travis-ci.org/) - Automated test and deploy. When your pull request is merged, Travis CI will automatically build and deploy the code.
