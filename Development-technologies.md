@@ -4,6 +4,7 @@ This page introduces some of the technologies used in this project.
 
 * [Bedrock](https://roots.io/bedrock/) - The website is built from the Bedrock WordPress boilerplate as a starting point.
 * [Composer](https://getcomposer.org/) - Bedrock includes Composer for mananging PHP dependencies.
+    * Plugins can be found in the [Packagist repository](https://wpackagist.org/). Composer dependencies are configured in [composer.json](https://github.com/politicalrev/political-revolution.com/blob/master/composer.json).
 
 ## Front-End Tools
 
@@ -11,6 +12,7 @@ This page introduces some of the technologies used in this project.
 * [Forty by HTML5 Up](https://html5up.net/forty) - The website's responsive design is based on a template called Forty.
 * [Sass](http://sass-lang.com/) - Sage includes Sass for creating CSS stylesheets. Sass is an extension of CSS that adds features like variables, imports, and hierarchical (nested) selectors.
 * [npm](https://www.npmjs.com/) - Sage includes npm for managing front-end dependencies.
+    * Npm dependencies are configured in [package.json](https://github.com/politicalrev/political-revolution.com/blob/master/web/app/themes/thepoliticalsage/package.json).
 
 ## Version control
 
