@@ -17,4 +17,4 @@ If there are comments and you need to make additional changes, commit more chang
 
 ## Forking the repository and creating a pull request from your fork
 
-
+If you don't have push privileges, you can still contribute pull requests.
